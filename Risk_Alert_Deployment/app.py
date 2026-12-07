@@ -1,12 +1,15 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import os
 
-model = joblib.load("risk_model.pkl")
-scaler = joblib.load("scaler.pkl")
-imputer = joblib.load("imputer.pkl")
-columns = joblib.load("feature_columns.pkl")
-model_name = joblib.load("model_name.pkl")
+path = os.path.dirname(os.path.abspath(__file__))
+
+model = joblib.load(os.path.join(path, "risk_model.pkl"))
+scaler = joblib.load(os.path.join(path, "scaler.pkl"))
+imputer = joblib.load(os.path.join(path, "imputer.pkl"))
+columns = joblib.load(os.path.join(path, "feature_columns.pkl"))
+model_name = joblib.load(os.path.join(path, "model_name.pkl"))
 
 st.title("Risk Alert Classifier")
 st.write("Predict whether a customer is Low Risk or High Risk")
