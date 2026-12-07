@@ -1,0 +1,35 @@
+Risk Alert Classifier
+1. What is Logistic Regression and why is it suitable for classification?
+
+Logistic Regression is a supervised learning algorithm that uses the sigmoid function to estimate the
+probability of a class. It is suitable for binary classification, such as predicting low-risk (0) or high-risk (1)
+customers.
+
+2. Explain classification performance metrics and why accuracy alone is insufficient.
+
+Accuracy, precision, recall and F1-score measure different aspects of classification performance. Accuracy
+alone can be misleading on imbalanced data because a model may correctly predict most low-risk
+customers while missing high-risk customers.
+
+3. Define Type-I Error and Type-II Error in the context of risk prediction.
+
+Type-I Error (False Positive) occurs when a low-risk customer is predicted as high-risk. Type-II Error (False
+Negative) occurs when a high-risk customer is predicted as low-risk, which may lead to financial losses.
+
+4. Explain Precision, Recall, F1-Score, TPR, and FPR.
+
+Precision = TP/(TP+FP), the proportion of predicted positives that are correct. Recall or TPR =
+TP/(TP+FN), the proportion of actual positives detected. F1-Score = 2 x Precision x Recall / (Precision +
+Recall). FPR = FP/(FP+TN), the proportion of actual negatives incorrectly flagged.
+
+5. What is AUC-ROC and how does it help in evaluating classifiers?
+
+The ROC curve plots True Positive Rate against False Positive Rate at different classification thresholds.
+AUC is the area under this curve. A higher AUC indicates better ability to distinguish high-risk and low-risk
+customers; 0.5 indicates random-level discrimination.
+
+6. Why does imbalanced data create problems in classification models?
+
+Imbalanced data contains many more samples of one class than another. A model may favour the majority
+class and miss minority-class customers, resulting in low recall despite high accuracy. Sampling
+techniques can help address this problem.
