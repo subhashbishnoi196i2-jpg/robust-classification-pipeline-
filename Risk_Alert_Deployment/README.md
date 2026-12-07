@@ -53,10 +53,9 @@ streamlit run app.py
 
 Enter customer details and click Predict Risk. Keep the saved model, scaler, imputer and feature columns in the same folder as app.py.
 
-## Live app and video
+## Live app 
 
-- Live Streamlit URL: add after deployment.
-- Video explanation URL: add after recording.
+- Live Streamlit URL: [add after deployment](https://risk-alert-classifier-subhash.streamlit.app/).
 
 ## Conclusion
 
